@@ -1,0 +1,7 @@
+{
+  "name": "Nongprue Police Digital Portal",
+  "description": "A modern, professional digital portal for Nongprue Police Station featuring e-services, news, and transparency policies.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

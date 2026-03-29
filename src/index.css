@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700;800&family=Sarabun:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", "Sarabun", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Prompt", sans-serif;
+
+  --color-police-red: #ba1a1a;
+  --color-police-dark: #3c0000;
+  --color-police-gold: #f27d26;
+}
+
+@layer base {
+  body {
+    @apply bg-[#fbf8fc] text-[#1b1b1e] font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+.glass-header {
+  @apply bg-police-dark/80 backdrop-blur-md border-b border-white/10;
+}
+
+.editorial-shadow {
+  box-shadow: 0 32px 64px -12px rgba(60, 0, 0, 0.12);
+}
