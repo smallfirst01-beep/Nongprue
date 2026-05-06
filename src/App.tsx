@@ -112,42 +112,46 @@ const Navbar = () => {
 
 const Hero = () => {
   return (
-    <section className="relative h-[90vh] min-h-[700px] flex items-center overflow-hidden">
-      <div className="absolute inset-0 z-0">
-        <img 
-          src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=2070&auto=format&fit=crop" 
-          alt="Police Station" 
-          className="w-full h-full object-cover"
-          referrerPolicy="no-referrer"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-police-dark/90 via-police-dark/40 to-transparent" />
-      </div>
+    <section className="relative min-h-[760px] flex items-center overflow-hidden bg-[#071634]">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(232,168,0,0.18),transparent_32%),radial-gradient(circle_at_80%_18%,rgba(125,168,255,0.26),transparent_40%),linear-gradient(135deg,#0d2a5e_0%,#1a3a6b_45%,#2d5aa0_100%)]" />
+      <div className="absolute -top-20 -left-16 w-80 h-80 rounded-full bg-white/10 blur-3xl" />
+      <div className="absolute -bottom-24 right-10 w-96 h-96 rounded-full bg-police-gold/20 blur-3xl" />
 
-      <div className="container mx-auto px-6 relative z-10">
-        <motion.div 
-          initial={{ opacity: 0, x: -50 }}
-          animate={{ opacity: 1, x: 0 }}
+      <div className="container mx-auto px-6 relative z-10 [perspective:1600px]">
+        <motion.div
+          initial={{ opacity: 0, y: 28 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
-          className="max-w-3xl"
+          className="relative rounded-[2rem] border border-white/20 bg-white/[0.06] backdrop-blur-xl shadow-[0_30px_90px_rgba(2,10,34,0.55)] p-6 md:p-10 lg:p-12 [transform-style:preserve-3d]"
         >
-          <span className="inline-block px-4 py-1 rounded-full bg-police-gold/20 text-police-gold text-xs font-bold tracking-widest uppercase mb-6 border border-police-gold/30">
-            Royal Thai Police
-          </span>
-          <h1 className="text-5xl md:text-7xl font-extrabold text-white leading-[1.1] mb-8 tracking-tight">
-            สภ.หนองปรือ:<br />
-            <span className="text-police-gold">ผู้พิทักษ์รับใช้ประชาชน</span>
-          </h1>
-          <p className="text-lg md:text-xl text-white/80 font-light max-w-xl mb-12 leading-relaxed">
-            The Digital Guardian of Nongprue. Providing safety, transparency, and accessible e-services for our community through modern innovation.
-          </p>
-          <div className="flex flex-wrap gap-4">
-            <button className="px-8 py-4 bg-police-red text-white rounded-xl font-bold text-lg hover:shadow-2xl hover:shadow-police-red/40 transition-all flex items-center gap-3">
-              <Megaphone size={20} />
-              แจ้งเหตุด่วนเหตุร้าย
-            </button>
-            <button className="px-8 py-4 bg-white/10 backdrop-blur-md text-white border border-white/20 rounded-xl font-bold text-lg hover:bg-white/20 transition-all">
-              เกี่ยวกับสถานี
-            </button>
+          <div className="absolute inset-0 rounded-[2rem] bg-[linear-gradient(120deg,rgba(255,255,255,0.18),transparent_38%)] pointer-events-none" />
+          <div className="grid lg:grid-cols-[220px_1fr] gap-8 items-center relative z-10">
+            <div className="mx-auto w-44 h-44 md:w-52 md:h-52 rounded-[1.8rem] bg-gradient-to-b from-white/30 to-white/5 border border-white/35 shadow-[0_20px_45px_rgba(0,0,0,0.35)] flex items-center justify-center [transform:translateZ(48px)_rotateY(-10deg)] transition-transform duration-500 hover:[transform:translateZ(56px)_rotateY(-5deg)]">
+              <img
+                src="/logo-nongprue.png"
+                alt="Nongprue Police logo"
+                className="w-[90%] h-[90%] object-contain drop-shadow-[0_8px_18px_rgba(0,0,0,0.4)]"
+              />
+            </div>
+
+            <div className="[transform:translateZ(28px)]">
+              <span className="inline-flex items-center px-4 py-1 rounded-full bg-police-gold/25 text-police-gold text-xs font-bold tracking-[0.2em] uppercase mb-5 border border-police-gold/35">
+                Royal Thai Police · Chonburi
+              </span>
+              <h1 className="text-4xl md:text-6xl font-extrabold text-white leading-[1.1] mb-4 tracking-tight">
+                สถานีตำรวจภูธรหนองปรือ
+              </h1>
+              <p className="text-base md:text-xl text-white/85 max-w-3xl leading-relaxed mb-8">
+                Nongprue Police Station | อ.บางละมุง จ.ชลบุรี | โทร. 038-197-007
+              </p>
+
+              <div className="flex flex-wrap gap-3 border-t border-white/20 pt-6">
+                <span className="px-4 py-2 rounded-full bg-police-gold text-[#3d2200] text-xs font-bold">ITA ปีงบประมาณ พ.ศ. 2569</span>
+                <span className="px-4 py-2 rounded-full bg-white/15 text-white/95 text-xs font-semibold border border-white/25">เปิดให้บริการ 24 ชั่วโมง</span>
+                <span className="px-4 py-2 rounded-full bg-white/15 text-white/95 text-xs font-semibold border border-white/25">ภ.จว.ชลบุรี</span>
+                <span className="px-4 py-2 rounded-full bg-white/15 text-white/95 text-xs font-semibold border border-white/25">สำนักงานตำรวจแห่งชาติ</span>
+              </div>
+            </div>
           </div>
         </motion.div>
       </div>
